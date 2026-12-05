@@ -99,7 +99,7 @@
 
 .masthead-composition {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(0, 1fr);
   gap: var(--editorial-gap);
   align-items: end;
 }
@@ -117,10 +117,12 @@
 
 .masthead-portrait {
   grid-area: 1 / 2;
+  justify-self: center;
   display: block;
   overflow: hidden;
+  width: min(100%, clamp(16rem, 22vw, 22rem));
   min-width: 0;
-  aspect-ratio: 1.56;
+  aspect-ratio: 4 / 5;
   background: #b3a799;
 }
 
@@ -132,7 +134,7 @@
 }
 
 .masthead-portrait img {
-  object-position: center 19%;
+  object-position: center 12%;
   filter: grayscale(0.82) sepia(0.1) contrast(0.96);
 }
 
@@ -437,7 +439,9 @@
 
   .masthead-portrait {
     grid-area: 1 / 2 / 3 / 3;
-    aspect-ratio: 1.24;
+    justify-self: end;
+    width: min(100%, 20rem);
+    aspect-ratio: 4 / 5;
   }
 
   .masthead-statement {
@@ -518,11 +522,14 @@
 
   .masthead-portrait {
     grid-area: 3 / 1;
-    aspect-ratio: 1.65;
+    justify-self: start;
+    width: min(100%, 20rem);
+    margin-top: 0.75rem;
+    aspect-ratio: 4 / 5;
   }
 
   .masthead-portrait img {
-    object-position: center 17%;
+    object-position: center 12%;
   }
 
   .editorial-projects,

@@ -85,7 +85,7 @@ export default function Home() {
               alt="Portrait of Sushant Sonbarse"
               width={710}
               height={1024}
-              sizes="(max-width: 620px) 90vw, (max-width: 1200px) 44vw, 610px"
+              sizes="(max-width: 620px) 320px, (max-width: 1200px) 320px, 352px"
               priority
             />
           </picture>
