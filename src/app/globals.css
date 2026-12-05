@@ -5,18 +5,18 @@
 @layer base {
   :root {
     color-scheme: light;
-    --paper: 244 240 231;
-    --panel: 235 227 215;
-    --ink: 38 37 30;
-    --muted: 88 80 70;
-    --rule: 87 71 58;
-    --signal: 143 47 38;
-    --ok: 30 104 68;
-    --warn: 126 77 19;
-    --accent: #873e2b;
-    --action: #843a29;
-    --action-ink: #fff;
-    --action-hover: #6a2d1f;
+    --paper: 255 255 255;
+    --panel: 244 244 245;
+    --ink: 10 10 10;
+    --muted: 82 82 91;
+    --rule: 24 24 27;
+    --signal: 194 52 27;
+    --ok: 22 101 52;
+    --warn: 133 77 14;
+    --accent: #c2341b;
+    --action: #0a0a0a;
+    --action-ink: #ffffff;
+    --action-hover: #c2341b;
     --gutter: clamp(1rem, 4.4vw, 4rem);
     --section-space: clamp(4.25rem, 8.5vw, 8.25rem);
     --radius: 0.2rem;
@@ -26,18 +26,18 @@
 
   .dark {
     color-scheme: dark;
-    --paper: 28 25 23;
-    --panel: 40 35 31;
-    --ink: 245 237 223;
-    --muted: 204 189 173;
-    --rule: 203 185 168;
-    --signal: 255 151 132;
-    --ok: 144 217 163;
-    --warn: 242 195 111;
-    --accent: #f4a989;
-    --action: #f4a989;
-    --action-ink: #2a1b15;
-    --action-hover: #ffc5ac;
+    --paper: 9 9 11;
+    --panel: 20 20 23;
+    --ink: 250 250 250;
+    --muted: 161 161 170;
+    --rule: 244 244 245;
+    --signal: 255 122 92;
+    --ok: 74 222 128;
+    --warn: 250 204 21;
+    --accent: #ff7a5c;
+    --action: #ffffff;
+    --action-ink: #09090b;
+    --action-hover: #ff7a5c;
   }
 
   html {

@@ -199,8 +199,8 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #25332e;
-  border: 1px solid #60716b;
+  background: #141417;
+  border: 1px solid rgb(var(--rule) / 0.16);
 }
 .case-artwork picture {
   position: relative;

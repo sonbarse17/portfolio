@@ -123,7 +123,7 @@
   width: min(100%, clamp(16rem, 22vw, 22rem));
   min-width: 0;
   aspect-ratio: 4 / 5;
-  background: #b3a799;
+  background: #18181b;
 }
 
 .masthead-portrait img,
@@ -340,9 +340,10 @@
 }
 
 .editorial-lab {
-  --accent: #f4a989;
-  color: #f5eddf;
-  background: #24221e;
+  --accent: #ff7a5c;
+  color: #fafafa;
+  background: #0a0a0a;
+  border-block: 1px solid rgb(244 244 245 / 0.14);
 }
 
 .editorial-lab-inner {
@@ -356,7 +357,7 @@
 .editorial-lab-copy > p:not(.editorial-label) {
   max-width: 32ch;
   margin-top: 0.75rem;
-  color: #e2d5c5;
+  color: #d4d4d8;
 }
 
 .editorial-lab-copy > .editorial-link {
@@ -366,7 +367,7 @@
 .editorial-lab-image {
   display: block;
   aspect-ratio: 1.77;
-  background: #725c4c;
+  background: #18181b;
   overflow: hidden;
 }
 
@@ -375,7 +376,7 @@
   flex-wrap: wrap;
   gap: 0 1.25rem;
   margin-top: 0.35rem;
-  color: #e2d5c5;
+  color: #d4d4d8;
 }
 
 .editorial-lab-links a {

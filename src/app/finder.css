@@ -9,10 +9,10 @@
   border-radius: 0.8rem;
   color: rgb(var(--ink));
   background: rgb(var(--paper));
-  box-shadow: 0 2rem 6rem #05090775;
+  box-shadow: 0 2rem 6rem rgb(0 0 0 / 0.45);
 }
 .portfolio-finder::backdrop {
-  background: #0b130dd1;
+  background: rgb(9 9 11 / 0.78);
 }
 .finder-panel {
   padding: clamp(0.78rem, 2.6vw, 1.45rem);

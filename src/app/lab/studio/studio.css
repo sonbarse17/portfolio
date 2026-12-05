@@ -1,13 +1,13 @@
 .engineering-studio .scene-hero {
-  --accent: #f4a989;
-  --action: #f4a989;
-  --action-ink: #2a1b15;
-  --action-hover: #ffc5ac;
-  --ink: 245 237 223;
-  --muted: 204 189 173;
-  --rule: 203 185 168;
+  --accent: #ff7a5c;
+  --action: #ffffff;
+  --action-ink: #09090b;
+  --action-hover: #ff7a5c;
+  --ink: 250 250 250;
+  --muted: 161 161 170;
+  --rule: 244 244 245;
   color: rgb(var(--ink));
-  background: #1c1917;
+  background: #09090b;
 }
 
 .engineering-studio .hero-name {
@@ -20,13 +20,13 @@
 }
 
 .engineering-studio .hero-actions .btn-quiet {
-  background-color: rgb(28 25 23 / 0.8);
-  border-color: rgb(203 185 168 / 0.45);
+  background-color: rgb(9 9 11 / 0.8);
+  border-color: rgb(244 244 245 / 0.35);
 }
 
 .engineering-studio .scene-hero-footer {
   align-items: center;
-  border-top-color: rgb(203 185 168 / 0.28);
+  border-top-color: rgb(244 244 245 / 0.16);
 }
 
 .engineering-studio .stack-caption {
@@ -34,23 +34,23 @@
 }
 
 .engineering-studio .stack-layers {
-  border-bottom-color: rgb(203 185 168 / 0.28);
-  background: rgb(203 185 168 / 0.22);
+  border-bottom-color: rgb(244 244 245 / 0.18);
+  background: rgb(244 244 245 / 0.14);
 }
 
 .engineering-studio .stack-layers button {
-  background: #181513;
-  color: #d9cbba;
+  background: #141417;
+  color: #d4d4d8;
 }
 
 .engineering-studio .stack-layers button:hover,
 .engineering-studio .stack-layers button[aria-pressed='true'] {
   color: var(--accent);
-  background: #2b2521;
+  background: #1f1f24;
 }
 
 .engineering-studio .stack-scene[data-layer='2'] {
-  --accent: #f4a989;
+  --accent: #ff7a5c;
 }
 
 /* Editorial typography for studio section & panel titles */
@@ -66,268 +66,268 @@
   line-height: 1.02;
 }
 
-/* Deployment pipeline section — warm charcoal + terracotta */
+/* Deployment pipeline section — dark black + vermilion */
 .engineering-studio .pipeline-section {
-  --paper: 28 25 23;
-  --panel: 40 35 31;
-  --ink: 245 237 223;
-  --muted: 204 189 173;
-  --rule: 203 185 168;
-  --accent: #f4a989;
-  --action: #f4a989;
-  --action-ink: #2a1b15;
-  --action-hover: #ffc5ac;
-  background: #24221e;
-  border-block: 1px solid rgb(203 185 168 / 0.22);
+  --paper: 9 9 11;
+  --panel: 20 20 23;
+  --ink: 250 250 250;
+  --muted: 161 161 170;
+  --rule: 244 244 245;
+  --accent: #ff7a5c;
+  --action: #ffffff;
+  --action-ink: #09090b;
+  --action-hover: #ff7a5c;
+  background: #111114;
+  border-block: 1px solid rgb(244 244 245 / 0.14);
 }
 
 .engineering-studio .pipeline-console {
-  border-color: rgb(203 185 168 / 0.35);
-  background: #1c1917;
+  border-color: rgb(244 244 245 / 0.2);
+  background: #09090b;
 }
 
 .engineering-studio .pipeline-art {
   background:
-    linear-gradient(rgb(203 185 168 / 0.11) 1px, transparent 1px) center / 30px 30px,
-    linear-gradient(90deg, rgb(203 185 168 / 0.11) 1px, transparent 1px) center / 30px 30px,
-    #171412;
+    linear-gradient(rgb(244 244 245 / 0.08) 1px, transparent 1px) center / 30px 30px,
+    linear-gradient(90deg, rgb(244 244 245 / 0.08) 1px, transparent 1px) center / 30px 30px,
+    #09090b;
 }
 
 .engineering-studio .pipeline-art-labels,
 .engineering-studio .pipeline-summary p {
-  color: #d9cbba;
+  color: #d4d4d8;
 }
 
 .engineering-studio .pipeline-plane {
-  fill: #292420;
-  stroke: #a89988;
+  fill: #18181b;
+  stroke: #71717a;
 }
 
 .engineering-studio .pipeline-plane-shadow {
-  fill: #1b1715;
-  stroke: #6a5e54;
+  fill: #111114;
+  stroke: #3f3f46;
 }
 
 .engineering-studio .pipeline-plane-inset {
-  stroke: #8e7f72;
+  stroke: #52525b;
 }
 
 .engineering-studio .pipeline-braces {
-  stroke: #7a6d61;
+  stroke: #52525b;
 }
 
 .engineering-studio .pipeline-route-track {
-  stroke: #6e6156;
+  stroke: #52525b;
 }
 
 .engineering-studio .pipeline-route-lit {
-  stroke: #f4a989;
+  stroke: #ff7a5c;
 }
 
 .engineering-studio .pipeline-route-packet {
-  stroke: #ffd8c7;
+  stroke: #ffb3a1;
 }
 
 .engineering-studio .pipeline-node-floor {
-  fill: #2c2622;
-  stroke: #9d8e80;
+  fill: #1c1c20;
+  stroke: #71717a;
 }
 
 .engineering-studio .pipeline-node-support {
-  stroke: #8e7f72;
+  stroke: #52525b;
 }
 
 .engineering-studio .pipeline-node-side {
-  fill: #3c342e;
-  stroke: #a89988;
+  fill: #27272a;
+  stroke: #71717a;
 }
 
 .engineering-studio .pipeline-node-face {
-  fill: #51463e;
-  stroke: #b8a99a;
+  fill: #3f3f46;
+  stroke: #a1a1aa;
 }
 
 .engineering-studio .pipeline-node-icon {
-  stroke: #f5eddf;
+  stroke: #fafafa;
 }
 
 .engineering-studio .pipeline-node text {
-  fill: #f0e5d5;
-  stroke: #171412;
+  fill: #e4e4e7;
+  stroke: #09090b;
 }
 
 .engineering-studio .pipeline-node[data-active='true'] .pipeline-node-face {
-  fill: #f4a989;
-  stroke: #ffd8c7;
+  fill: #ff7a5c;
+  stroke: #ffc4b5;
 }
 
 .engineering-studio .pipeline-node[data-active='true'] .pipeline-node-side {
-  fill: #9b5a42;
-  stroke: #f4a989;
+  fill: #9b301c;
+  stroke: #ff7a5c;
 }
 
 .engineering-studio .pipeline-node[data-active='true'] .pipeline-node-icon {
-  stroke: #2a1b15;
+  stroke: #09090b;
 }
 
 .engineering-studio .pipeline-node[data-active='true'] text {
-  fill: #f4a989;
+  fill: #ff7a5c;
 }
 
 .engineering-studio .pipeline-controls {
-  border-block-color: rgb(203 185 168 / 0.3);
+  border-block-color: rgb(244 244 245 / 0.18);
 }
 
 .engineering-studio .pipeline-controls button + button {
-  border-left-color: rgb(203 185 168 / 0.3);
+  border-left-color: rgb(244 244 245 / 0.18);
 }
 
 .engineering-studio .pipeline-controls button:hover {
-  background: #2b2622;
+  background: #18181b;
 }
 
 .engineering-studio .pipeline-controls button[aria-pressed='true'] {
-  color: #f4a989;
-  background: #2f2823;
-  box-shadow: inset 0 -2px #f4a989;
+  color: #ff7a5c;
+  background: #1f1f24;
+  box-shadow: inset 0 -2px #ff7a5c;
 }
 
 .engineering-studio .pipeline-chapters {
-  border-left-color: rgb(203 185 168 / 0.3);
+  border-left-color: rgb(244 244 245 / 0.18);
 }
 
 .engineering-studio .release-run {
-  border-color: rgb(203 185 168 / 0.35);
-  background: #1c1917;
-  color: #f5eddf;
+  border-color: rgb(244 244 245 / 0.2);
+  background: #09090b;
+  color: #fafafa;
 }
 
 .engineering-studio .release-description,
 .engineering-studio .release-steps small {
-  color: #ccbdad;
+  color: #a1a1aa;
 }
 
 .engineering-studio .release-steps li {
-  border-bottom-color: rgb(203 185 168 / 0.22);
+  border-bottom-color: rgb(244 244 245 / 0.14);
 }
 
 .engineering-studio .release-steps [data-state='running'] {
-  color: #f4a989;
-  border-color: #f4a989;
+  color: #ff7a5c;
+  border-color: #ff7a5c;
 }
 
 .engineering-studio .release-steps [data-state='passed'] small {
-  color: #90d9a3;
+  color: #4ade80;
 }
 
 .engineering-studio .release-steps [data-state='failed'] small,
 .engineering-studio .release-steps [data-state='rolled-back'] small {
-  color: #ff9784;
+  color: #ff7a5c;
 }
 
 .engineering-studio .release-outcome {
-  color: #d9e8cf;
+  color: #d4d4d8;
 }
 
 .engineering-studio .release-outcome p + p {
-  color: #f4a989;
+  color: #ff7a5c;
 }
 
-/* Technology ecosystem map — warm charcoal + terracotta */
+/* Technology ecosystem map — dark black + vermilion */
 .engineering-studio .capability-controls {
-  --accent: #f4a989;
-  background: #24221e;
-  color: #f5eddf;
+  --accent: #ff7a5c;
+  background: #0e0e11;
+  color: #fafafa;
 }
 
 .engineering-studio .capability-grid-line {
-  stroke: rgb(203 185 168 / 0.35);
+  stroke: rgb(244 244 245 / 0.22);
 }
 
 .engineering-studio .capability-core {
-  fill: #2c2723;
-  stroke: #f4a989;
+  fill: #18181b;
+  stroke: #ff7a5c;
 }
 
 .engineering-studio .capability-wire {
-  stroke: #8e7f72;
+  stroke: #52525b;
 }
 
 .engineering-studio [data-live='true'] .capability-wire {
-  stroke: #f4a989;
+  stroke: #ff7a5c;
 }
 
 .engineering-studio .capability-wiring [data-related='true'] .capability-wire {
-  stroke: #d4b89f;
+  stroke: #a1a1aa;
 }
 
 .engineering-studio .capability-packet {
-  stroke: #ffd8c7;
+  stroke: #ffc4b5;
 }
 
 .engineering-studio .capability-controls button {
-  border-color: rgb(203 185 168 / 0.35);
-  background: #2c2723;
-  color: #f5eddf;
+  border-color: rgb(244 244 245 / 0.22);
+  background: #18181b;
+  color: #fafafa;
 }
 
 .engineering-studio .capability-controls button:hover {
-  border-color: #f4a989;
+  border-color: #ff7a5c;
 }
 
 .engineering-studio .capability-controls button[data-related='true'] {
-  border-color: #d4b89f;
+  border-color: #a1a1aa;
 }
 
 .engineering-studio .capability-controls button[aria-pressed='true'] {
-  background: #3d3129;
-  color: #f4a989;
-  border-color: #f4a989;
+  background: #27272a;
+  color: #ff7a5c;
+  border-color: #ff7a5c;
 }
 
-/* Recovery section — warm charcoal + terracotta */
+/* Recovery section — dark black + vermilion */
 .engineering-studio .recovery-section {
-  --accent: #f4a989;
-  --action: #f4a989;
-  --action-hover: #ffc5ac;
-  --action-ink: #2a1b15;
-  --ink: 245 237 223;
-  --muted: 204 189 173;
-  --rule: 203 185 168;
-  background: #1c1917;
+  --accent: #ff7a5c;
+  --action: #ffffff;
+  --action-hover: #ff7a5c;
+  --action-ink: #09090b;
+  --ink: 250 250 250;
+  --muted: 161 161 170;
+  --rule: 244 244 245;
+  background: #09090b;
 }
 
 .engineering-studio .recovery-stage .failover-film {
-  background: #1c1917;
+  background: #09090b;
 }
 
 .engineering-studio .recovery-stage .failover-viewport {
-  background: #1c1917;
-  border-color: rgb(203 185 168 / 0.3);
+  background: #09090b;
+  border-color: rgb(244 244 245 / 0.18);
 }
 
 .engineering-studio .recovery-stage .failover-viewport::after {
   background:
-    linear-gradient(90deg, #1c1917e8 0%, #1c1917cc 24%, #1c191733 59%, transparent 82%),
-    linear-gradient(0deg, #1c1917f5, transparent 28%);
+    linear-gradient(90deg, #09090be8 0%, #09090bcc 24%, #09090b33 59%, transparent 82%),
+    linear-gradient(0deg, #09090bf5, transparent 28%);
 }
 
 .engineering-studio .recovery-copy .btn-quiet {
-  background: rgb(28 25 23 / 0.8);
-  border-color: rgb(203 185 168 / 0.45);
+  background: rgb(9 9 11 / 0.8);
+  border-color: rgb(244 244 245 / 0.35);
 }
 
 .engineering-studio .recovery-embed {
-  --panel: 40 35 31;
-  --paper: 28 25 23;
+  --panel: 20 20 23;
+  --paper: 9 9 11;
 }
 
 @media (max-width: 760px) {
   .engineering-studio .scene-hero {
-    background: #1c1917;
+    background: #09090b;
   }
 
   .engineering-studio .recovery-stage .failover-viewport::after {
-    background: linear-gradient(180deg, #1c1917, #1c191718 29%, transparent 54%, #141210cc);
+    background: linear-gradient(180deg, #09090b, #09090b18 29%, transparent 54%, #09090bcc);
   }
 }
