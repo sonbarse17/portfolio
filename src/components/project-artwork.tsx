@@ -23,8 +23,8 @@ export function ProjectArtwork({ slug, cover = false }: { slug: string; cover?: 
           src={image}
           alt=""
           fill
-          loading={cover ? 'eager' : 'lazy'}
-          fetchPriority={cover ? 'high' : 'auto'}
+          priority={cover}
+          loading={cover ? undefined : 'lazy'}
           sizes="(max-width: 800px) 90vw, (max-width: 1450px) 53vw, 740px"
         />
       </picture>

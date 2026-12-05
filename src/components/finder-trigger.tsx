@@ -32,7 +32,7 @@ export function FinderTrigger() {
       <button
         type="button"
         ref={trigger}
-        className="header-tool"
+        className="header-tool finder-trigger"
         title="Find in portfolio (Ctrl or Command + K)"
         aria-label="Find in portfolio"
         aria-keyshortcuts="Control+K Meta+K"
@@ -52,6 +52,9 @@ export function FinderTrigger() {
           <circle cx="10.5" cy="10.5" r="5.7" />
           <path d="m15 15 4.6 4.6" strokeLinecap="round" />
         </svg>
+        <kbd className="finder-kbd" aria-hidden="true">
+          ⌘K
+        </kbd>
       </button>
       {open && <PortfolioFinder onClose={close} />}
     </>

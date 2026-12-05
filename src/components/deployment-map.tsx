@@ -193,7 +193,7 @@ export function DeploymentMap() {
           <div>
             <p className="eyebrow">Deployment path</p>
             <h2 id="pipeline-title" className="h-section">
-              From commit to production.
+              From commit to production
             </h2>
           </div>
           <p className="section-note">

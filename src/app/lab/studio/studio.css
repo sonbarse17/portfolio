@@ -1,11 +1,13 @@
 .engineering-studio .scene-hero {
-  --accent: #fcbf9d;
-  --action: #f4ad89;
-  --action-ink: #281912;
-  --action-hover: #ffcbad;
-  --rule: 210 188 166;
+  --accent: #f4a989;
+  --action: #f4a989;
+  --action-ink: #2a1b15;
+  --action-hover: #ffc5ac;
+  --ink: 245 237 223;
+  --muted: 204 189 173;
+  --rule: 203 185 168;
   color: rgb(var(--ink));
-  background: radial-gradient(ellipse at 73% 38%, #2f2c23, #191b16 54%, #151511 78%);
+  background: #1c1917;
 }
 
 .engineering-studio .hero-name {
@@ -17,6 +19,315 @@
   font-weight: 400;
 }
 
+.engineering-studio .hero-actions .btn-quiet {
+  background-color: rgb(28 25 23 / 0.8);
+  border-color: rgb(203 185 168 / 0.45);
+}
+
 .engineering-studio .scene-hero-footer {
   align-items: center;
+  border-top-color: rgb(203 185 168 / 0.28);
+}
+
+.engineering-studio .stack-caption {
+  color: rgb(var(--ink));
+}
+
+.engineering-studio .stack-layers {
+  border-bottom-color: rgb(203 185 168 / 0.28);
+  background: rgb(203 185 168 / 0.22);
+}
+
+.engineering-studio .stack-layers button {
+  background: #181513;
+  color: #d9cbba;
+}
+
+.engineering-studio .stack-layers button:hover,
+.engineering-studio .stack-layers button[aria-pressed='true'] {
+  color: var(--accent);
+  background: #2b2521;
+}
+
+.engineering-studio .stack-scene[data-layer='2'] {
+  --accent: #f4a989;
+}
+
+/* Editorial typography for studio section & panel titles */
+.engineering-studio .pipeline-heading .h-section,
+.engineering-studio .pipeline-chapter h3,
+.engineering-studio .release-run > h3,
+.engineering-studio .home-capabilities .h-section,
+.engineering-studio .capability-detail h3,
+.engineering-studio .recovery-copy .h-section {
+  font-family: var(--font-editorial), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+/* Deployment pipeline section — warm charcoal + terracotta */
+.engineering-studio .pipeline-section {
+  --paper: 28 25 23;
+  --panel: 40 35 31;
+  --ink: 245 237 223;
+  --muted: 204 189 173;
+  --rule: 203 185 168;
+  --accent: #f4a989;
+  --action: #f4a989;
+  --action-ink: #2a1b15;
+  --action-hover: #ffc5ac;
+  background: #24221e;
+  border-block: 1px solid rgb(203 185 168 / 0.22);
+}
+
+.engineering-studio .pipeline-console {
+  border-color: rgb(203 185 168 / 0.35);
+  background: #1c1917;
+}
+
+.engineering-studio .pipeline-art {
+  background:
+    linear-gradient(rgb(203 185 168 / 0.11) 1px, transparent 1px) center / 30px 30px,
+    linear-gradient(90deg, rgb(203 185 168 / 0.11) 1px, transparent 1px) center / 30px 30px,
+    #171412;
+}
+
+.engineering-studio .pipeline-art-labels,
+.engineering-studio .pipeline-summary p {
+  color: #d9cbba;
+}
+
+.engineering-studio .pipeline-plane {
+  fill: #292420;
+  stroke: #a89988;
+}
+
+.engineering-studio .pipeline-plane-shadow {
+  fill: #1b1715;
+  stroke: #6a5e54;
+}
+
+.engineering-studio .pipeline-plane-inset {
+  stroke: #8e7f72;
+}
+
+.engineering-studio .pipeline-braces {
+  stroke: #7a6d61;
+}
+
+.engineering-studio .pipeline-route-track {
+  stroke: #6e6156;
+}
+
+.engineering-studio .pipeline-route-lit {
+  stroke: #f4a989;
+}
+
+.engineering-studio .pipeline-route-packet {
+  stroke: #ffd8c7;
+}
+
+.engineering-studio .pipeline-node-floor {
+  fill: #2c2622;
+  stroke: #9d8e80;
+}
+
+.engineering-studio .pipeline-node-support {
+  stroke: #8e7f72;
+}
+
+.engineering-studio .pipeline-node-side {
+  fill: #3c342e;
+  stroke: #a89988;
+}
+
+.engineering-studio .pipeline-node-face {
+  fill: #51463e;
+  stroke: #b8a99a;
+}
+
+.engineering-studio .pipeline-node-icon {
+  stroke: #f5eddf;
+}
+
+.engineering-studio .pipeline-node text {
+  fill: #f0e5d5;
+  stroke: #171412;
+}
+
+.engineering-studio .pipeline-node[data-active='true'] .pipeline-node-face {
+  fill: #f4a989;
+  stroke: #ffd8c7;
+}
+
+.engineering-studio .pipeline-node[data-active='true'] .pipeline-node-side {
+  fill: #9b5a42;
+  stroke: #f4a989;
+}
+
+.engineering-studio .pipeline-node[data-active='true'] .pipeline-node-icon {
+  stroke: #2a1b15;
+}
+
+.engineering-studio .pipeline-node[data-active='true'] text {
+  fill: #f4a989;
+}
+
+.engineering-studio .pipeline-controls {
+  border-block-color: rgb(203 185 168 / 0.3);
+}
+
+.engineering-studio .pipeline-controls button + button {
+  border-left-color: rgb(203 185 168 / 0.3);
+}
+
+.engineering-studio .pipeline-controls button:hover {
+  background: #2b2622;
+}
+
+.engineering-studio .pipeline-controls button[aria-pressed='true'] {
+  color: #f4a989;
+  background: #2f2823;
+  box-shadow: inset 0 -2px #f4a989;
+}
+
+.engineering-studio .pipeline-chapters {
+  border-left-color: rgb(203 185 168 / 0.3);
+}
+
+.engineering-studio .release-run {
+  border-color: rgb(203 185 168 / 0.35);
+  background: #1c1917;
+  color: #f5eddf;
+}
+
+.engineering-studio .release-description,
+.engineering-studio .release-steps small {
+  color: #ccbdad;
+}
+
+.engineering-studio .release-steps li {
+  border-bottom-color: rgb(203 185 168 / 0.22);
+}
+
+.engineering-studio .release-steps [data-state='running'] {
+  color: #f4a989;
+  border-color: #f4a989;
+}
+
+.engineering-studio .release-steps [data-state='passed'] small {
+  color: #90d9a3;
+}
+
+.engineering-studio .release-steps [data-state='failed'] small,
+.engineering-studio .release-steps [data-state='rolled-back'] small {
+  color: #ff9784;
+}
+
+.engineering-studio .release-outcome {
+  color: #d9e8cf;
+}
+
+.engineering-studio .release-outcome p + p {
+  color: #f4a989;
+}
+
+/* Technology ecosystem map — warm charcoal + terracotta */
+.engineering-studio .capability-controls {
+  --accent: #f4a989;
+  background: #24221e;
+  color: #f5eddf;
+}
+
+.engineering-studio .capability-grid-line {
+  stroke: rgb(203 185 168 / 0.35);
+}
+
+.engineering-studio .capability-core {
+  fill: #2c2723;
+  stroke: #f4a989;
+}
+
+.engineering-studio .capability-wire {
+  stroke: #8e7f72;
+}
+
+.engineering-studio [data-live='true'] .capability-wire {
+  stroke: #f4a989;
+}
+
+.engineering-studio .capability-wiring [data-related='true'] .capability-wire {
+  stroke: #d4b89f;
+}
+
+.engineering-studio .capability-packet {
+  stroke: #ffd8c7;
+}
+
+.engineering-studio .capability-controls button {
+  border-color: rgb(203 185 168 / 0.35);
+  background: #2c2723;
+  color: #f5eddf;
+}
+
+.engineering-studio .capability-controls button:hover {
+  border-color: #f4a989;
+}
+
+.engineering-studio .capability-controls button[data-related='true'] {
+  border-color: #d4b89f;
+}
+
+.engineering-studio .capability-controls button[aria-pressed='true'] {
+  background: #3d3129;
+  color: #f4a989;
+  border-color: #f4a989;
+}
+
+/* Recovery section — warm charcoal + terracotta */
+.engineering-studio .recovery-section {
+  --accent: #f4a989;
+  --action: #f4a989;
+  --action-hover: #ffc5ac;
+  --action-ink: #2a1b15;
+  --ink: 245 237 223;
+  --muted: 204 189 173;
+  --rule: 203 185 168;
+  background: #1c1917;
+}
+
+.engineering-studio .recovery-stage .failover-film {
+  background: #1c1917;
+}
+
+.engineering-studio .recovery-stage .failover-viewport {
+  background: #1c1917;
+  border-color: rgb(203 185 168 / 0.3);
+}
+
+.engineering-studio .recovery-stage .failover-viewport::after {
+  background:
+    linear-gradient(90deg, #1c1917e8 0%, #1c1917cc 24%, #1c191733 59%, transparent 82%),
+    linear-gradient(0deg, #1c1917f5, transparent 28%);
+}
+
+.engineering-studio .recovery-copy .btn-quiet {
+  background: rgb(28 25 23 / 0.8);
+  border-color: rgb(203 185 168 / 0.45);
+}
+
+.engineering-studio .recovery-embed {
+  --panel: 40 35 31;
+  --paper: 28 25 23;
+}
+
+@media (max-width: 760px) {
+  .engineering-studio .scene-hero {
+    background: #1c1917;
+  }
+
+  .engineering-studio .recovery-stage .failover-viewport::after {
+    background: linear-gradient(180deg, #1c1917, #1c191718 29%, transparent 54%, #141210cc);
+  }
 }

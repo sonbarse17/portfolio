@@ -136,6 +136,20 @@ export function PortfolioFinder({ onClose }: { onClose: () => void }) {
             </button>
           </section>
         )}
+        <p className="finder-hints">
+          <span>
+            <kbd>↑</kbd> <kbd>↓</kbd> Navigate
+          </span>
+          <span>
+            <kbd>Enter</kbd> Open
+          </span>
+          <span>
+            <kbd>Esc</kbd> Close
+          </span>
+          <span>
+            Type <code>diagnostics</code> for build info
+          </span>
+        </p>
       </div>
     </dialog>
   )

@@ -68,3 +68,22 @@
 .finder-diagnostics .btn-quiet {
   margin-top: 0.65rem;
 }
+.finder-hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.9rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid rgb(var(--rule) / 0.22);
+  font-size: 0.75rem;
+  color: rgb(var(--muted));
+}
+.finder-hints kbd,
+.finder-hints code {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  padding: 0.12rem 0.32rem;
+  border: 1px solid rgb(var(--rule) / 0.32);
+  border-radius: 4px;
+  color: rgb(var(--ink));
+}

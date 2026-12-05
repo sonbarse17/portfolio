@@ -97,6 +97,25 @@
   height: 1.15rem;
 }
 
+.header-tool.finder-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  width: auto;
+  padding-inline: 0.55rem;
+}
+
+.finder-kbd {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  line-height: 1;
+  padding: 0.2rem 0.35rem;
+  border: 1px solid rgb(var(--rule) / 0.32);
+  border-radius: 4px;
+  color: rgb(var(--muted));
+}
+
 .skip-link {
   @apply sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 focus:z-50;
   padding: 0.6rem 1rem;
@@ -164,6 +183,25 @@
   .header-actions {
     padding-inline-start: 0;
     border: 0;
+  }
+
+  .header-tool.finder-trigger {
+    width: 2.75rem;
+    padding-inline: 0;
+  }
+
+  .finder-kbd {
+    display: none;
+  }
+}
+
+@media (max-width: 390px) {
+  .main-nav ul {
+    gap: 0.2rem;
+  }
+
+  .main-nav a {
+    font-size: 0.8125rem;
   }
 }
 

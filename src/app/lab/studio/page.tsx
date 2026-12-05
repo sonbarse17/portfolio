@@ -75,7 +75,7 @@ export default function StudioPage() {
               <div>
                 <p className="eyebrow">Technology ecosystem</p>
                 <h2 id="capabilities" className="h-section">
-                  Where the tools fit.
+                  Where the tools fit
                 </h2>
               </div>
               <p className="section-note">

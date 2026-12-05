@@ -408,8 +408,7 @@
 .trace-component-label {
   margin-block-end: 0.5rem;
   color: rgb(var(--muted));
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.02em;
 }
 
 .trace-component-status {

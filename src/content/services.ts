@@ -10,7 +10,7 @@ export type Service = {
 export const services: Service[] = [
   {
     id: 'cicd-pipeline',
-    title: 'CI/CD Pipeline Setup & Optimization',
+    title: 'CI/CD pipeline setup and optimization',
     description:
       'Automate your build, test, and deployment processes for faster, more reliable releases.',
     covers: [
@@ -28,7 +28,7 @@ export const services: Service[] = [
   },
   {
     id: 'cloud-infrastructure',
-    title: 'Cloud Infrastructure Design & Management',
+    title: 'Cloud infrastructure design and management',
     description:
       'Architect and manage scalable, secure, and cost-effective cloud infrastructure on AWS, GCP, or Azure.',
     covers: [
@@ -46,7 +46,7 @@ export const services: Service[] = [
   },
   {
     id: 'kubernetes-consulting',
-    title: 'Kubernetes Consulting & Implementation',
+    title: 'Kubernetes consulting and implementation',
     description: 'Deploy, manage, and scale containerized applications with Kubernetes.',
     covers: [
       'EKS or GKE cluster design and upgrades',
@@ -63,7 +63,7 @@ export const services: Service[] = [
   },
   {
     id: 'iac-services',
-    title: 'Infrastructure as Code (IaC) Services',
+    title: 'Infrastructure as Code (IaC) services',
     description:
       'Manage your infrastructure with code using Terraform for consistency and reliability.',
     covers: [
@@ -81,7 +81,7 @@ export const services: Service[] = [
   },
   {
     id: 'cloud-cost-optimization',
-    title: 'Cloud Cost Optimization',
+    title: 'Cloud cost optimization',
     description:
       'Analyze and optimize your cloud spending to reduce costs without sacrificing performance.',
     covers: [
@@ -99,7 +99,7 @@ export const services: Service[] = [
   },
   {
     id: 'devops-strategy',
-    title: 'DevOps Strategy & Consulting',
+    title: 'DevOps strategy and consulting',
     description:
       "Get expert guidance on your DevOps strategy to improve your team's efficiency and productivity.",
     covers: [

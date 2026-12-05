@@ -86,8 +86,7 @@ export default function Home() {
               width={710}
               height={1024}
               sizes="(max-width: 620px) 90vw, (max-width: 1200px) 44vw, 610px"
-              loading="eager"
-              fetchPriority="high"
+              priority
             />
           </picture>
         </div>
@@ -245,7 +244,7 @@ export default function Home() {
         <div>
           <p className="editorial-label">Contact</p>
           <h2 id="contact" className="editorial-title">
-            Let’s talk infrastructure.
+            Let’s talk infrastructure
           </h2>
           <p className="editorial-contact-note">
             Tell me what you’re building or what’s slowing your team down.

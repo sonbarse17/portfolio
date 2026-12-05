@@ -30,3 +30,39 @@ jobs:
 
       - name: Lighthouse
         run: npx --yes @lhci/cli@0.15.x autorun --collect.staticDistDir=out --upload.target=temporary-public-storage
+
+  deploy:
+    needs: verify
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Check Firebase service account secret
+        id: check
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_PORTFOLIO_D74A9 }}
+        run: |
+          if [ -n "$FIREBASE_SA" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build static export
+        if: steps.check.outputs.enabled == 'true'
+        run: npm ci && npm run build
+
+      - name: Deploy to Firebase Hosting
+        if: steps.check.outputs.enabled == 'true'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_PORTFOLIO_D74A9 }}
+          channelId: live
+          projectId: portfolio-d74a9

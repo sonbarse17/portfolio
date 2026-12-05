@@ -22,6 +22,10 @@
   margin-top: clamp(3rem, 6.5vw, 6rem);
 }
 .catalog-section > h2 {
+  font-family: var(--font-editorial), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
   margin-bottom: 1.35rem;
 }
 .catalog-list {
@@ -34,18 +38,26 @@
   display: grid;
   grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
   gap: 0.5rem clamp(1.25rem, 5vw, 5rem);
-  align-items: center;
-  padding: clamp(1.15rem, 3vw, 2rem) 0.3rem;
+  align-items: baseline;
+  padding: clamp(1.25rem, 3vw, 2rem) 0.5rem;
   transition: background-color var(--fast) var(--ease);
 }
 .catalog-row:hover {
   background: rgb(var(--panel));
 }
-.catalog-row:hover .display {
+.catalog-row:hover .display,
+.catalog-row:hover .catalog-heading {
   color: var(--accent);
 }
-.catalog-row .display {
+.catalog-row .display,
+.catalog-row .catalog-heading {
   transition: color var(--fast) var(--ease);
+}
+.catalog-heading {
+  font-family: var(--font-editorial), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
 }
 
 .detail-masthead {
@@ -56,7 +68,11 @@
   margin-top: 1.3rem;
 }
 .detail-masthead .h-section {
-  font-size: clamp(2.6rem, 6.1vw, 6.2rem);
+  font-family: var(--font-editorial), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6.1vw, 5.5rem);
+  letter-spacing: -0.035em;
+  line-height: 1.02;
 }
 .detail-masthead .lede {
   color: rgb(var(--muted));
@@ -185,6 +201,12 @@
   overflow: hidden;
   background: #25332e;
   border: 1px solid #60716b;
+}
+.case-artwork picture {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .case-artwork img {
   object-fit: cover;

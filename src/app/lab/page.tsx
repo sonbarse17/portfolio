@@ -18,33 +18,43 @@ export default function LabPage() {
         </p>
       </RouteIntro>
 
-      <ul className="catalog-list" aria-label="Engineering studio">
-        <li>
-          <Link href="/lab/studio" className="catalog-row">
-            <div>
-              <p className="eyebrow">Trace · Deploy · Recover</p>
-              <h2 className="display mt-1 text-3xl sm:text-4xl">Engineering studio</h2>
-            </div>
-            <p className="text-muted">
-              Follow a request through the stack, run a release and trace a recovery.
-            </p>
-          </Link>
-        </li>
-      </ul>
-
-      <ul className="catalog-list catalog-section" aria-label="Simulations">
-        {labs.map((lab) => (
-          <li key={lab.slug}>
-            <Link href={`/lab/${lab.slug}`} className="catalog-row">
+      <section className="catalog-section" aria-labelledby="studio-heading">
+        <h2 id="studio-heading" className="text-3xl sm:text-4xl">
+          Interactive studio
+        </h2>
+        <ul className="catalog-list">
+          <li>
+            <Link href="/lab/studio" className="catalog-row">
               <div>
-                <p className="eyebrow">{lab.title}</p>
-                <h2 className="display mt-1 text-3xl sm:text-4xl">{lab.question}</h2>
+                <p className="eyebrow">Trace · Deploy · Recover</p>
+                <h3 className="catalog-heading mt-1 text-3xl sm:text-4xl">Engineering studio</h3>
               </div>
-              <p className="text-muted">{lab.summary}</p>
+              <p className="text-muted">
+                Follow a request through the stack, run a release and trace a recovery.
+              </p>
             </Link>
           </li>
-        ))}
-      </ul>
+        </ul>
+      </section>
+
+      <section className="catalog-section" aria-labelledby="simulations-heading">
+        <h2 id="simulations-heading" className="text-3xl sm:text-4xl">
+          Simulations
+        </h2>
+        <ul className="catalog-list">
+          {labs.map((lab) => (
+            <li key={lab.slug}>
+              <Link href={`/lab/${lab.slug}`} className="catalog-row">
+                <div>
+                  <p className="eyebrow">{lab.title}</p>
+                  <h3 className="catalog-heading mt-1 text-3xl sm:text-4xl">{lab.question}</h3>
+                </div>
+                <p className="text-muted">{lab.summary}</p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
     </main>
   )
 }

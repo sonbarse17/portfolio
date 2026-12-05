@@ -105,7 +105,7 @@ test('a failed contact submission keeps the draft and provides a contact alterna
   await page.route('https://api.emailjs.com/**', (route) => route.abort())
   await page.goto('/#contact')
 
-  const contact = page.getByRole('region', { name: 'Let’s talk infrastructure.' })
+  const contact = page.getByRole('region', { name: 'Let’s talk infrastructure' })
   await contact.getByLabel('Name').fill('Portfolio browser test')
   await contact.getByLabel('Email').fill('browser-test@example.com')
   const message = contact.getByLabel('What are you working on?')

@@ -20,7 +20,7 @@ export default function AtlasPage() {
       </RouteIntro>
 
       <nav aria-label="Domains" className="mt-10">
-        <ol className="flex flex-wrap gap-x-5 gap-y-1">
+        <ol className="flex flex-wrap gap-3">
           {domains.map((domain) => (
             <li key={domain.id}>
               <a href={`#${domain.id}`} className="btn-quiet">
@@ -43,7 +43,10 @@ export default function AtlasPage() {
             >
               <div className="grid gap-6 lg:grid-cols-12">
                 <div className="lg:col-span-5">
-                  <h2 id={`${domain.id}-title`} className="display mt-2 text-5xl sm:text-6xl">
+                  <h2
+                    id={`${domain.id}-title`}
+                    className="catalog-heading mt-2 text-4xl sm:text-5xl"
+                  >
                     {domain.title}
                   </h2>
                   <p className="lede mt-4">{domain.position}</p>
@@ -56,9 +59,7 @@ export default function AtlasPage() {
                 <dl className="hairline divide-y lg:col-span-6 lg:col-start-7">
                   {domain.topics.map((topic) => (
                     <div key={topic.name} className="hairline py-3 first:pt-0">
-                      <dt className="font-display text-lg font-bold [font-stretch:85%]">
-                        {topic.name}
-                      </dt>
+                      <dt className="font-display text-base font-medium">{topic.name}</dt>
                       <dd className="leading-snug text-muted">{topic.note}</dd>
                     </div>
                   ))}

@@ -23,14 +23,14 @@ export default function FreelancePage() {
       </RouteIntro>
 
       <section className="catalog-section" aria-labelledby="offer">
-        <h2 id="offer" className="display text-3xl sm:text-4xl">
+        <h2 id="offer" className="text-3xl sm:text-4xl">
           What I offer
         </h2>
         <ul className="catalog-list">
           {services.map((service) => (
             <li key={service.id}>
               <Link href={`/services/${service.id}`} className="catalog-row">
-                <h3 className="display text-2xl sm:text-3xl">{service.title}</h3>
+                <h3 className="catalog-heading text-2xl sm:text-3xl">{service.title}</h3>
                 <p className="text-muted">{service.description}</p>
               </Link>
             </li>
@@ -39,13 +39,13 @@ export default function FreelancePage() {
       </section>
 
       <section aria-labelledby="how" className="catalog-section">
-        <h2 id="how" className="h-section">
+        <h2 id="how" className="text-4xl sm:text-5xl">
           How we’ll work
         </h2>
         <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {engagement.map(({ step, detail }) => (
             <li key={step} className="hairline border-t pt-4">
-              <h3 className="display text-3xl">{step}</h3>
+              <h3 className="catalog-heading text-3xl">{step}</h3>
               <p className="mt-2 text-muted">{detail}</p>
             </li>
           ))}

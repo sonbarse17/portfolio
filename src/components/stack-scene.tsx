@@ -229,8 +229,7 @@ export function StackScene() {
             src={`${still}.webp`}
             alt=""
             fill
-            fetchPriority="high"
-            loading="eager"
+            priority
             onLoad={() => setPosterReady(true)}
             sizes="(max-width: 760px) 100vw, 62vw"
           />
