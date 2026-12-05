@@ -135,7 +135,6 @@
 
 .masthead-portrait img {
   object-position: center 12%;
-  filter: grayscale(0.82) sepia(0.1) contrast(0.96);
 }
 
 .masthead-details {
@@ -413,21 +412,84 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .masthead-folio {
+    animation: editorial-rise 340ms var(--ease) both;
+  }
+
+  .editorial-name span {
+    animation: editorial-rise 440ms var(--ease) 40ms both;
+  }
+
+  .editorial-name span + span {
+    animation-delay: 90ms;
+  }
+
   .masthead-portrait {
-    animation: portrait-open 520ms var(--ease) both;
+    animation: portrait-open 520ms var(--ease) 90ms both;
+  }
+
+  .masthead-portrait img {
+    animation: portrait-settle 620ms var(--ease) 90ms both;
+  }
+
+  .masthead-statement {
+    animation: editorial-rise 400ms var(--ease) 140ms both;
+  }
+
+  .masthead-details {
+    animation: editorial-rise 400ms var(--ease) 190ms both;
+  }
+
+  .editorial-link span,
+  .editorial-project-arrow {
+    transition: transform var(--fast) var(--ease);
+  }
+
+  .editorial-link:hover span {
+    transform: translateX(3px);
+  }
+
+  .editorial-project-link:hover .editorial-project-arrow {
+    transform: translate(2px, -2px);
   }
 
   .editorial-project .case-artwork img {
-    transition: scale 420ms var(--ease);
+    transition: transform 420ms var(--ease);
   }
 
   .editorial-project-link:hover img {
-    scale: 1.025;
+    transform: scale(1.025);
+  }
+
+  @keyframes editorial-rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 
   @keyframes portrait-open {
-    from { clip-path: inset(0 0 5%); }
-    to { clip-path: inset(0); }
+    from {
+      opacity: 0;
+      clip-path: inset(0 0 8%);
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(0);
+    }
+  }
+
+  @keyframes portrait-settle {
+    from {
+      transform: scale(1.03);
+    }
+    to {
+      transform: scale(1);
+    }
   }
 }
 

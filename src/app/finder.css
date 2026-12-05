@@ -11,6 +11,21 @@
   background: rgb(var(--paper));
   box-shadow: 0 2rem 6rem rgb(0 0 0 / 0.45);
 }
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-finder[open] {
+    animation: finder-open 200ms var(--ease) both;
+  }
+  @keyframes finder-open {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
 .portfolio-finder::backdrop {
   background: rgb(9 9 11 / 0.78);
 }

@@ -20,8 +20,9 @@
     --gutter: clamp(1rem, 4.4vw, 4rem);
     --section-space: clamp(4.25rem, 8.5vw, 8.25rem);
     --radius: 0.2rem;
-    --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-    --fast: 180ms;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --fast: 160ms;
+    --enter: 420ms;
   }
 
   .dark {
@@ -160,7 +161,7 @@
   }
   .btn:active:not(:disabled),
   .btn-quiet:active:not(:disabled) {
-    transform: translateY(1px);
+    transform: scale(0.98);
   }
   .field {
     @apply w-full bg-paper px-3 py-2.5 text-ink placeholder:text-muted;
@@ -173,6 +174,21 @@
   .flow {
     stroke-dasharray: 3 5;
     animation: flow 1.4s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal='pending'] {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  [data-reveal='visible'] {
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+      opacity var(--enter) var(--ease) var(--reveal-delay, 0ms),
+      transform var(--enter) var(--ease) var(--reveal-delay, 0ms);
   }
 }
 

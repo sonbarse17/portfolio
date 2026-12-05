@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import { ThemeProvider } from '@/components/theme-provider'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { ScrollReveal } from '@/components/scroll-reveal'
 import { site } from '@/content/site'
 import { homeTitle } from '@/lib/metadata'
 import './globals.css'
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           disableTransitionOnChange
         >
           <SiteHeader />
+          <ScrollReveal />
           <div id="content" tabIndex={-1}>
             {children}
           </div>
