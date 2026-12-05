@@ -66,9 +66,9 @@ export default function Home() {
           <span>Sushant</span> <span>Sonbarse</span>
         </h1>
         <div className="masthead-composition">
-          <p className="masthead-statement">I build systems for the day things break.</p>
+          <p className="masthead-statement">I build systems for the day things break</p>
           <div className="masthead-details">
-            <p>Cloud infrastructure, CI/CD, and Kubernetes.</p>
+            <p>Cloud infrastructure, CI/CD, and Kubernetes</p>
             <div className="masthead-actions">
               <Link href="#work" className="editorial-link">
                 See the work <Arrow />
@@ -124,7 +124,7 @@ export default function Home() {
                 </div>
               </Link>
               {i === 0 && (
-                <p className="editorial-image-note">Project covers are conceptual illustrations.</p>
+                <p className="editorial-image-note">Project covers are conceptual illustrations</p>
               )}
             </article>
           ))}
@@ -135,7 +135,7 @@ export default function Home() {
         <div className="wrap editorial-about-inner">
           <p className="editorial-label">About me</p>
           <h2 id="about-title" className="editorial-title">
-            From computer science to production.
+            From computer science to production
           </h2>
           <div className="editorial-about-copy">
             <p>

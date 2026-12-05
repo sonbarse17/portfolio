@@ -20,8 +20,7 @@
 
 .editorial-label {
   color: var(--accent);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.02em;
 }
 
 .editorial-label::before {

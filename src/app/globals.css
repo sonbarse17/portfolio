@@ -101,8 +101,7 @@
   .eyebrow {
     @apply label;
     color: var(--accent);
-    text-transform: uppercase;
-    letter-spacing: 0.095em;
+    letter-spacing: 0.02em;
   }
   .lede {
     font-size: clamp(1.125rem, 1.7vw, 1.5rem);
