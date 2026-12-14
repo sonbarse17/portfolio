@@ -22,10 +22,10 @@
   margin-top: clamp(3rem, 6.5vw, 6rem);
 }
 .catalog-section > h2 {
-  font-family: var(--font-editorial), Georgia, serif;
-  font-weight: 400;
+  font-family: var(--font-mono), monospace;
+  font-weight: 500;
   letter-spacing: -0.03em;
-  line-height: 1.06;
+  line-height: 1.08;
   margin-bottom: 1.35rem;
 }
 .catalog-list {
@@ -54,10 +54,10 @@
   transition: color var(--fast) var(--ease);
 }
 .catalog-heading {
-  font-family: var(--font-editorial), Georgia, serif;
-  font-weight: 400;
+  font-family: var(--font-mono), monospace;
+  font-weight: 500;
   letter-spacing: -0.03em;
-  line-height: 1.08;
+  line-height: 1.12;
 }
 
 .detail-masthead {
@@ -68,11 +68,11 @@
   margin-top: 1.3rem;
 }
 .detail-masthead .h-section {
-  font-family: var(--font-editorial), Georgia, serif;
-  font-weight: 400;
-  font-size: clamp(2.6rem, 6.1vw, 5.5rem);
-  letter-spacing: -0.035em;
-  line-height: 1.02;
+  font-family: var(--font-mono), monospace;
+  font-weight: 500;
+  font-size: clamp(2.1rem, 4.6vw, 4.1rem);
+  letter-spacing: -0.04em;
+  line-height: 1.06;
 }
 .detail-masthead .lede {
   color: rgb(var(--muted));

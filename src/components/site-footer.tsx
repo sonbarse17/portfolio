@@ -8,7 +8,10 @@ export function SiteFooter() {
       <div className="wrap footer-inner">
         <div className="footer-signature">
           <SiteWordmark />
-          <p>{site.role}</p>
+          <p>
+            <span className="footer-status-dot" aria-hidden="true" />
+            {site.role} · status: online
+          </p>
         </div>
         <nav aria-label="Footer" className="footer-index">
           <ul>

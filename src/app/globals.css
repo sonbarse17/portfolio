@@ -87,22 +87,26 @@
     font-size: clamp(2.55rem, 5.3vw, 5.4rem);
   }
   .h-page {
-    font-family: var(--font-editorial), Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(3.65rem, 10vw, 9rem);
-    letter-spacing: -0.055em;
-    line-height: 0.94;
+    font-family: var(--font-mono), monospace;
+    font-weight: 500;
+    font-size: clamp(2.85rem, 7.2vw, 6.2rem);
+    letter-spacing: -0.045em;
+    line-height: 0.98;
   }
   .label {
     @apply font-mono font-medium;
     font-size: 0.8125rem;
     line-height: 1.5;
-    letter-spacing: 0.035em;
+    letter-spacing: 0.02em;
   }
   .eyebrow {
     @apply label;
     color: var(--accent);
-    letter-spacing: 0.02em;
+    letter-spacing: 0.015em;
+  }
+  .eyebrow::before {
+    content: '$ ';
+    opacity: 0.72;
   }
   .lede {
     font-size: clamp(1.125rem, 1.7vw, 1.5rem);
@@ -179,16 +183,12 @@
 
 @media (prefers-reduced-motion: no-preference) {
   [data-reveal='pending'] {
-    opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(10px);
   }
 
   [data-reveal='visible'] {
-    opacity: 1;
     transform: translateY(0);
-    transition:
-      opacity var(--enter) var(--ease) var(--reveal-delay, 0ms),
-      transform var(--enter) var(--ease) var(--reveal-delay, 0ms);
+    transition: transform var(--enter) var(--ease) var(--reveal-delay, 0ms);
   }
 }
 

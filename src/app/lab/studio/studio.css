@@ -11,12 +11,12 @@
 }
 
 .engineering-studio .hero-name {
-  max-width: 9ch;
-  font-family: var(--font-editorial), Georgia, serif;
-  font-size: clamp(3.5rem, 7.7vw, 8.5rem);
-  line-height: 0.91;
-  letter-spacing: -0.06em;
-  font-weight: 400;
+  max-width: 11ch;
+  font-family: var(--font-mono), monospace;
+  font-size: clamp(2.5rem, 5.4vw, 5.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.05em;
+  font-weight: 500;
 }
 
 .engineering-studio .hero-actions .btn-quiet {
@@ -53,17 +53,17 @@
   --accent: #ff7a5c;
 }
 
-/* Editorial typography for studio section & panel titles */
+/* Terminal monospace typography for studio section & panel titles */
 .engineering-studio .pipeline-heading .h-section,
 .engineering-studio .pipeline-chapter h3,
 .engineering-studio .release-run > h3,
 .engineering-studio .home-capabilities .h-section,
 .engineering-studio .capability-detail h3,
 .engineering-studio .recovery-copy .h-section {
-  font-family: var(--font-editorial), Georgia, serif;
-  font-weight: 400;
+  font-family: var(--font-mono), monospace;
+  font-weight: 500;
   letter-spacing: -0.035em;
-  line-height: 1.02;
+  line-height: 1.04;
 }
 
 /* Deployment pipeline section — dark black + vermilion */

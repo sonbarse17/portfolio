@@ -21,13 +21,13 @@ const mono = localFont({
   weight: '100 900',
   display: 'swap',
   variable: '--font-mono',
-  preload: false,
 })
 const editorial = localFont({
   src: './fonts/newsreader-latin.woff2',
   weight: '400 600',
   display: 'swap',
   variable: '--font-editorial',
+  preload: false,
 })
 
 export const metadata: Metadata = {
@@ -67,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <ThemeProvider
           attribute="class"
-          defaultTheme="light"
+          defaultTheme="system"
           enableSystem
           disableTransitionOnChange
         >

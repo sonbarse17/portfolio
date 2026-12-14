@@ -66,6 +66,9 @@ export function SiteHeader() {
                     className={href === '/#contact' ? 'nav-contact' : undefined}
                     prefetch={false}
                   >
+                    <span className="nav-prefix" aria-hidden="true">
+                      ./
+                    </span>
                     {label}
                   </Link>
                 </li>

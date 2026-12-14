@@ -40,11 +40,13 @@
   margin-bottom: 0.75rem;
 }
 .finder-heading h2 {
-  font-size: 1.3rem;
-  font-weight: 635;
+  font-family: var(--font-mono), monospace;
+  font-size: 1.15rem;
+  font-weight: 600;
   line-height: 1.12;
 }
 .finder-results {
+  font-family: var(--font-mono), monospace;
   list-style: none;
   margin-top: 0.73rem;
   max-height: min(25rem, 52dvh);
